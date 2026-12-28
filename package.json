@@ -21,7 +21,6 @@
     "@receptron/event_agent_generator": "^0.0.7",
     "@receptron/graphai_vue_cytoscape": "^0.3.0",
     "@unhead/vue": "^3.5.5",
-    "core-js": "^3.51.0",
     "graphai": "^2.0.18",
     "markdown-it": "^15.0.3",
     "pinia": "^4.1.1",
