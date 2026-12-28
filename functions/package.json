@@ -35,8 +35,5 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.77.0"
   },
-  "private": true,
-  "resolutions": {
-    "**/rimraf": "^6.1.6"
-  }
+  "private": true
 }
